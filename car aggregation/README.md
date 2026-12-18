@@ -1,4 +1,4 @@
-# Polish version
+# Polish version (English version below)
 # Symulacja samochodu: silnik i bak paliwa
 
 Prosty projekt w Pythonie, który modeluje samochód złożony z silnika i baku

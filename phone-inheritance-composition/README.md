@@ -1,4 +1,4 @@
-# Polish version
+# Polish version (English version below)
 
 # Telefon, smartfon i tablet: dziedziczenie i kompozycja
 

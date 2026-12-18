@@ -1,4 +1,4 @@
-#Polish version
+# Polish version
 # Prosty system bankowy
 
 Projekt w Pythonie, który symuluje bank z kontami klientów. Program pozwala
@@ -102,7 +102,7 @@ Niewystarczające środki na koncie 7
 - jak sprawdzać poprawność danych przed wykonaniem operacji,
 - jak samodzielnie napisać algorytm sortowania.
 
-#English version
+# English version
 # Simple Banking System
 
 A Python project that simulates a bank with customer accounts. The program

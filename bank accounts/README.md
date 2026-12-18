@@ -1,4 +1,4 @@
-# Polish version
+# Polish version (English version below)
 # Prosty system bankowy
 
 Projekt w Pythonie, który symuluje bank z kontami klientów. Program pozwala

@@ -1,4 +1,4 @@
-# Polish version
+# Polish version (English version below)
 
 # Generator losowych strumieni symboli
 
